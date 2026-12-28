@@ -1,0 +1,59 @@
+﻿node : C:\Users\Deepak 
+Kishor 
+Bhatt\Desktop\Bhatt 
+Services\read_pdf.js:7
+At line:1 char:1
++ node read_pdf.js 
+2>&1 | Out-File 
+-Encoding utf8 err.txt
++ ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (C:\Users\Deep   
+ ak...s\read_pdf.js    
+:7:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+pdf(dataBuffer).then(fu
+nction (data) {
+^
+
+TypeError: pdf is not 
+a function
+    at 
+Object.<anonymous> 
+(C:\Users\Deepak 
+Kishor 
+Bhatt\Desktop\Bhatt Ser
+vices\read_pdf.js:7:1)
+    at Module._compile 
+(node:internal/modules/
+cjs/loader:1760:14)
+    at Object..js (node
+:internal/modules/cjs/l
+oader:1893:10)
+    at Module.load (nod
+e:internal/modules/cjs/
+loader:1480:32)
+    at Module._load (no
+de:internal/modules/cjs
+/loader:1299:12)
+    at TracingChannel.t
+raceSync (node:diagnost
+ics_channel:328:14)
+    at wrapModuleLoad (
+node:internal/modules/c
+js/loader:244:24)
+    at Module.executeUs
+erEntryPoint [as 
+runMain] (node:internal
+/modules/run_main:154:5
+)
+    at node:internal/ma
+in/run_main_module:33:4
+7
+
+Node.js v24.11.0

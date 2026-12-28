@@ -1,0 +1,50 @@
+x [Client Component SSR]
+    ./Desktop/Projects/A
+pplications and Web 
+Apps/Bhatt Services/app/
+services/web-and-app-dev
+elopment/builder/page.ts
+x [Server Component]
+
+https://nextjs.org/docs/
+messages/module-not-foun
+d
+
+
+    at <unknown> (./Desk
+top/Projects/Application
+s and Web Apps/Bhatt Ser
+vices/app/services/web-a
+nd-app-development/web/[
+package]/page.tsx:224:8)
+    at <unknown> (https:
+//nextjs.org/docs/app/ap
+i-reference/file-convent
+ions/route-segment-confi
+g)
+    at <unknown> (./Desk
+top/Projects/Application
+s and Web Apps/Bhatt Ser
+vices/app/services/web-a
+nd-app-development/build
+er/page.tsx:9:1)
+    at <unknown> (https:
+//nextjs.org/docs/messag
+es/module-not-found)
+    at <unknown> (./Desk
+top/Projects/Application
+s and Web Apps/Bhatt Ser
+vices/app/services/web-a
+nd-app-development/web/[
+package]/page.tsx:10:1)
+    at <unknown> (https:
+//nextjs.org/docs/messag
+es/module-not-found)
+    at <unknown> (./Desk
+top/Projects/Application
+s and Web Apps/Bhatt Ser
+vices/components/service
+s/ProposalPDF.tsx:1:1)
+    at <unknown> (https:
+//nextjs.org/docs/messag
+es/module-not-found)
